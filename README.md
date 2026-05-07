@@ -2,7 +2,7 @@
 
 ### 🔗 Live Website
 
-[OUR RAJSHAHI Live Demo](https://rashelmahmudrabbi.github.io/our-rajshahi/?utm_source=chatgpt.com)
+[OUR RAJSHAHI Live Demo](https://rashelmahmudrabbi.github.io/our-rajshahi/)
 
 ---
 
